@@ -4,10 +4,6 @@ class A:
 
     def test2(self):
         print("test 1 commit 2")
- 
-class B:
-    def __init__(self, y):
-        print("test 2 commit 1")
-
-    def test2(self):
-        print("test 2 commit 2")
+    
+    def test3(self):
+        print("test 1 commit 3")
