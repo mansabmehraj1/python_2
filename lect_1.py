@@ -7,3 +7,6 @@ class A:
     
     def test3(self):
         print("test 1 commit 3")
+    
+    def next_file(self):
+        print("test 1 commit 4")
